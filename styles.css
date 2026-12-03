@@ -69,7 +69,7 @@ section { padding: clamp(72px, 10vw, 140px) var(--pad); }
 .hero__mosaic img:nth-child(4) { width: 34%; height: 50%; right: 4%; bottom: 2%; transform: rotate(-4deg); }
 .hero { align-items: center; padding-top: 100px; padding-bottom: 60px; }
 .hero__mosaic { top: 50%; transform: translateY(-46%); }
-.hero__inner { max-width: 50vw; }
+.hero__inner { max-width: calc(56vw - 2 * var(--pad) - 48px); }
 .hero h1 { font-size: clamp(40px, 5.4vw, 80px); }
 @media (max-width: 960px) {
   .hero { flex-direction: column; justify-content: flex-end; align-items: stretch; padding-top: 0; }
